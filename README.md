@@ -13,4 +13,4 @@ React, TS, Vite, Metronic · .NET 8, ASP.NET API, EF · SQL Server
 CI/CD con GitHub Actions, CodeQL, Dependabot
 
 ## Contacto
-[LinkedIn](www.linkedin.com/in/david-artavia-arias-65280685) · [GitHub](https://github.com/ProgDAVAA) · ✉️ darias911@gmail.com
+[LinkedIn](http://linkedin.com/in/david-artavia-arias-65280685) · [GitHub](https://github.com/ProgDAVAA) · ✉️ darias911@gmail.com
